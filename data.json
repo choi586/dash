@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01T01:15:43+09:00",
-  "generated_label": "12/01 01:15",
-  "generated_long": "2026년 12월 1일 화요일 01:15",
+  "generated_at": "2026-12-01T01:22:58+09:00",
+  "generated_label": "12/01 01:22",
+  "generated_long": "2026년 12월 1일 화요일 01:22",
   "updated_by": "수수 (Pickle)",
   "attribution": {
     "weather": "<a href=\"https://developer.apple.com/weatherkit/data-source-attribution/\">&#xF8FF; Weather</a>",
@@ -13,7 +13,7 @@
       "name": "김포",
       "place": "Gimpo-si, Gyeonggi-do, South Korea",
       "now": {
-        "time": "2026-12-01T01:15",
+        "time": "2026-12-01T01:22",
         "temp": 11,
         "feels": 7,
         "condition": "Mostly Clear",
@@ -216,9 +216,9 @@
       "air": {
         "available": true,
         "station": "한강신도시",
-        "observed_at": "2026-12-01T00:00:00+09:00",
+        "observed_at": "2026-12-01T01:00:00+09:00",
         "pm10": {
-          "value": 82.0,
+          "value": 91.0,
           "grade_1h": "나쁨",
           "grade_24h": "보통"
         },
@@ -231,10 +231,10 @@
     },
     "suwon": {
       "key": "suwon",
-      "name": "수원",
-      "place": "Suwon-si, Gyeonggi-do, South Korea",
+      "name": "수원 영통동",
+      "place": "Yeongtong-dong, Yeongtong-gu, Suwon-si, Gyeonggi-do, South Korea",
       "now": {
-        "time": "2026-12-01T01:15",
+        "time": "2026-12-01T01:21",
         "temp": 11,
         "feels": 9,
         "condition": "Partly Cloudy",
@@ -279,7 +279,7 @@
         },
         {
           "time": "2026-12-01T05:00",
-          "temp": 9,
+          "temp": 8,
           "condition": "Mostly Clear",
           "pop": 0
         },
@@ -411,7 +411,7 @@
           "low": 4,
           "pop": 81,
           "sunrise": "07:30",
-          "sunset": "17:14"
+          "sunset": "17:13"
         },
         {
           "date": "2026-12-06",
@@ -421,7 +421,7 @@
           "low": 11,
           "pop": 86,
           "sunrise": "07:31",
-          "sunset": "17:14"
+          "sunset": "17:13"
         },
         {
           "date": "2026-12-07",
@@ -430,22 +430,22 @@
           "high": 12,
           "low": 9,
           "pop": 76,
-          "sunrise": "07:32",
-          "sunset": "17:14"
+          "sunrise": "07:31",
+          "sunset": "17:13"
         }
       ],
       "air": {
         "available": true,
-        "station": "신풍동",
-        "observed_at": "2026-12-01T00:00:00+09:00",
+        "station": "영통동",
+        "observed_at": "2026-12-01T01:00:00+09:00",
         "pm10": {
-          "value": 69.0,
+          "value": 67.0,
           "grade_1h": "보통",
           "grade_24h": "보통"
         },
         "pm25": {
-          "value": 30.0,
-          "grade_1h": "보통",
+          "value": 44.0,
+          "grade_1h": "나쁨",
           "grade_24h": "보통"
         }
       }

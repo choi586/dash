@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""김포·수원 날씨와 대기질을 받아 data.json과 index.html 내장 기본 데이터를 갱신한다.
+"""김포·수원 영통동 날씨와 대기질을 받아 data.json과 index.html 내장 기본 데이터를 갱신한다.
 
 사용법:
     python3 tools/update_data.py            # data.json + index.html 동시 갱신
@@ -24,7 +24,7 @@ KST = ZoneInfo("Asia/Seoul")
 
 CITIES = [
     ("gimpo", "김포", "Gimpo-si, Gyeonggi-do, South Korea"),
-    ("suwon", "수원", "Suwon-si, Gyeonggi-do, South Korea"),
+    ("suwon", "수원 영통동", "Yeongtong-dong, Suwon, Gyeonggi-do, South Korea"),
 ]
 
 WEEKDAY_KO = {"Mon": "월", "Tue": "화", "Wed": "수", "Thu": "목", "Fri": "금", "Sat": "토", "Sun": "일"}
