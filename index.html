@@ -96,6 +96,7 @@ button{font-family:inherit}
 }
 body.dark .room-card{background:linear-gradient(180deg,#241f38 0%, #1d1930 70%, #191b2c 100%)}
 .room-svg{display:block;width:100%;height:auto;overflow:visible}
+@media(min-width:820px){.room-svg{max-width:720px;margin:0 auto}}
 .hint{font-size:11.5px;color:var(--muted);text-align:center;margin:0 0 14px}
 .hint b{color:var(--purple-ink);font-weight:700}
 
@@ -123,16 +124,16 @@ body.dark .lamp-glow{opacity:1}
 
 /* 수수 말풍선 */
 .bubble{
-  position:absolute;left:50%;top:9%;transform:translate(-50%,6px) scale(.96);
-  max-width:70%;background:#fff;border:1px solid var(--line);
-  border-radius:16px;padding:10px 13px;font-size:13px;font-weight:600;color:var(--ink);
+  position:absolute;left:46%;bottom:47%;transform:translate(-50%,6px) scale(.96);
+  max-width:58%;background:#fff;border:1px solid var(--line);
+  border-radius:16px;padding:9px 12px;font-size:12.5px;font-weight:600;color:var(--ink);
   box-shadow:0 8px 24px rgba(70,50,120,.16);
   opacity:0;pointer-events:none;transition:opacity .25s, transform .25s;z-index:3;
   line-height:1.45;
 }
 .bubble.show{opacity:1;transform:translate(-50%,0) scale(1)}
 .bubble::after{
-  content:"";position:absolute;left:26px;bottom:-7px;width:12px;height:12px;background:#fff;
+  content:"";position:absolute;left:50%;margin-left:-6px;bottom:-7px;width:12px;height:12px;background:#fff;
   border-right:1px solid var(--line);border-bottom:1px solid var(--line);transform:rotate(45deg);border-radius:0 0 3px 0;
 }
 body.dark .bubble,body.dark .bubble::after{background:#2b2540}
@@ -523,7 +524,7 @@ function weekHtml(c) {
     const left = ((d.low - lo) / span) * 100;
     const width = Math.max(8, ((d.high - d.low) / span) * 100);
     return `<div class="wrow${i === 0 ? ' today' : ''}">
-      <div class="wd">${i === 0 ? '오늘' : d.weekday + '요일'.slice(0, 0) + '요일'}</div>
+      <div class="wd">${i === 0 ? '오늘' : d.weekday + '요일'}</div>
       <div>${icon(ci.key, 20)}</div>
       <div class="pop">${d.pop >= 20 ? d.pop + '%' : ''}</div>
       <div class="bar"><i style="left:${left.toFixed(1)}%;width:${width.toFixed(1)}%"></i></div>
