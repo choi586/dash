@@ -124,7 +124,7 @@ body.dark .lamp-glow{opacity:1}
 
 /* 수수 말풍선 */
 .bubble{
-  position:absolute;left:46%;bottom:47%;transform:translate(-50%,6px) scale(.96);
+  position:absolute;left:46%;bottom:49%;transform:translate(-50%,6px) scale(.96);
   max-width:58%;background:#fff;border:1px solid var(--line);
   border-radius:16px;padding:9px 12px;font-size:12.5px;font-weight:600;color:var(--ink);
   box-shadow:0 8px 24px rgba(70,50,120,.16);
@@ -150,11 +150,11 @@ body.dark .bubble,body.dark .bubble::after{background:#2b2540}
   background:var(--card-soft);border:1px dashed var(--line);border-radius:14px;padding:8px 12px;margin-bottom:12px;
 }
 .compare b{color:var(--ink)}
-.cities{display:grid;gap:12px;grid-template-columns:1fr}
+.cities{display:grid;gap:12px;grid-template-columns:1fr;min-width:0}
 @media(min-width:760px){.cities{grid-template-columns:1fr 1fr}}
 .cities[data-mode="gimpo"] .city[data-city="suwon"]{display:none}
 .cities[data-mode="suwon"] .city[data-city="gimpo"]{display:none}
-.city{border:1px solid var(--line);border-radius:18px;padding:14px;background:var(--card-soft);transition:border-color .2s, box-shadow .2s}
+.city{min-width:0;border:1px solid var(--line);border-radius:18px;padding:14px;background:var(--card-soft);transition:border-color .2s, box-shadow .2s}
 .city.flash{border-color:var(--purple);box-shadow:0 0 0 3px var(--purple-soft)}
 .city-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .city-name{font-size:14px;font-weight:800;display:flex;align-items:baseline;gap:6px}
@@ -168,7 +168,7 @@ body.dark .bubble,body.dark .bubble::after{background:#2b2540}
 .temp-meta .hi{color:#e07a5f}.temp-meta .lo{color:var(--blue)}
 .chips{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:12px}
 .chip{font-size:11.5px;color:var(--ink-2);background:var(--card);border:1px solid var(--line-2);border-radius:999px;padding:4px 9px;white-space:nowrap}
-.hours{display:flex;gap:4px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none;-ms-overflow-style:none;-webkit-overflow-scrolling:touch}
+.hours{min-width:0;display:flex;gap:4px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none;-ms-overflow-style:none;-webkit-overflow-scrolling:touch}
 .hours::-webkit-scrollbar{display:none}
 .hour{flex:0 0 auto;width:47px;text-align:center;border-radius:12px;padding:6px 2px}
 .hour.now{background:var(--purple-soft)}
