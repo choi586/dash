@@ -137,6 +137,7 @@ body.dark .lamp-glow{opacity:1}
   border-right:1px solid var(--line);border-bottom:1px solid var(--line);transform:rotate(45deg);border-radius:0 0 3px 0;
 }
 body.dark .bubble,body.dark .bubble::after{background:#2b2540}
+@media(max-width:480px){.bubble{font-size:12px;max-width:62%;padding:8px 11px}}
 
 /* ── 날씨 ── */
 .seg{display:inline-flex;background:var(--card-soft);border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px}
@@ -853,7 +854,6 @@ $('#refreshBtn').addEventListener('click', () => refresh(true));
 if (store.dark) document.body.classList.add('dark');
 renderAll();
 refresh(false);
-setTimeout(() => say(greeting(), 7000), 900);
 </script>
 </body>
 </html>
