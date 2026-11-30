@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01T01:04:54+09:00",
-  "generated_label": "12/01 01:04",
-  "generated_long": "2026년 12월 1일 화요일 01:04",
+  "generated_at": "2026-12-01T01:15:43+09:00",
+  "generated_label": "12/01 01:15",
+  "generated_long": "2026년 12월 1일 화요일 01:15",
   "updated_by": "수수 (Pickle)",
   "attribution": {
     "weather": "<a href=\"https://developer.apple.com/weatherkit/data-source-attribution/\">&#xF8FF; Weather</a>",
@@ -13,19 +13,19 @@
       "name": "김포",
       "place": "Gimpo-si, Gyeonggi-do, South Korea",
       "now": {
-        "time": "2026-12-01T01:00",
+        "time": "2026-12-01T01:15",
         "temp": 11,
         "feels": 7,
         "condition": "Mostly Clear",
-        "humidity": 91,
-        "wind_kmh": 14,
+        "humidity": 92,
+        "wind_kmh": 13,
         "wind_direction": "W",
         "uv": 0,
         "night": true
       },
       "today": {
-        "high": 12,
-        "low": 2,
+        "high": 11,
+        "low": 3,
         "pop": 0,
         "sunrise": "07:29",
         "sunset": "17:15",
@@ -47,7 +47,7 @@
         {
           "time": "2026-12-01T03:00",
           "temp": 9,
-          "condition": "Clear",
+          "condition": "Mostly Clear",
           "pop": 0
         },
         {
@@ -64,7 +64,7 @@
         },
         {
           "time": "2026-12-01T06:00",
-          "temp": 6,
+          "temp": 7,
           "condition": "Mostly Clear",
           "pop": 0
         },
@@ -95,7 +95,7 @@
         {
           "time": "2026-12-01T11:00",
           "temp": 8,
-          "condition": "Partly Cloudy",
+          "condition": "Mostly Cloudy",
           "pop": 0
         },
         {
@@ -112,14 +112,14 @@
         },
         {
           "time": "2026-12-01T14:00",
-          "temp": 9,
+          "temp": 10,
           "condition": "Partly Cloudy",
           "pop": 0
         },
         {
           "time": "2026-12-01T15:00",
           "temp": 10,
-          "condition": "Mostly Cloudy",
+          "condition": "Partly Cloudy",
           "pop": 0
         },
         {
@@ -137,7 +137,7 @@
         {
           "time": "2026-12-01T18:00",
           "temp": 7,
-          "condition": "Mostly Clear",
+          "condition": "Partly Cloudy",
           "pop": 0
         }
       ],
@@ -146,8 +146,8 @@
           "date": "2026-12-01",
           "weekday": "화",
           "condition": "Partly Cloudy",
-          "high": 12,
-          "low": 2,
+          "high": 11,
+          "low": 3,
           "pop": 0,
           "sunrise": "07:29",
           "sunset": "17:15"
@@ -156,7 +156,7 @@
           "date": "2026-12-02",
           "weekday": "수",
           "condition": "Drizzle",
-          "high": 11,
+          "high": 10,
           "low": 1,
           "pop": 49,
           "sunrise": "07:30",
@@ -166,7 +166,7 @@
           "date": "2026-12-03",
           "weekday": "목",
           "condition": "Rain",
-          "high": 12,
+          "high": 11,
           "low": 3,
           "pop": 80,
           "sunrise": "07:31",
@@ -198,7 +198,7 @@
           "condition": "Heavy Rain",
           "high": 12,
           "low": 9,
-          "pop": 86,
+          "pop": 85,
           "sunrise": "07:34",
           "sunset": "17:14"
         },
@@ -206,7 +206,7 @@
           "date": "2026-12-07",
           "weekday": "월",
           "condition": "Rain",
-          "high": 10,
+          "high": 12,
           "low": 7,
           "pop": 70,
           "sunrise": "07:35",
@@ -234,8 +234,8 @@
       "name": "수원",
       "place": "Suwon-si, Gyeonggi-do, South Korea",
       "now": {
-        "time": "2026-12-01T01:00",
-        "temp": 12,
+        "time": "2026-12-01T01:15",
+        "temp": 11,
         "feels": 9,
         "condition": "Partly Cloudy",
         "humidity": 92,
@@ -255,7 +255,7 @@
       "hours": [
         {
           "time": "2026-12-01T01:00",
-          "temp": 12,
+          "temp": 11,
           "condition": "Partly Cloudy",
           "pop": 0
         },
@@ -267,7 +267,7 @@
         },
         {
           "time": "2026-12-01T03:00",
-          "temp": 10,
+          "temp": 11,
           "condition": "Mostly Clear",
           "pop": 0
         },
@@ -279,7 +279,7 @@
         },
         {
           "time": "2026-12-01T05:00",
-          "temp": 8,
+          "temp": 9,
           "condition": "Mostly Clear",
           "pop": 0
         },
@@ -377,7 +377,7 @@
           "date": "2026-12-02",
           "weekday": "수",
           "condition": "Cloudy",
-          "high": 14,
+          "high": 13,
           "low": 1,
           "pop": 29,
           "sunrise": "07:27",
@@ -428,7 +428,7 @@
           "weekday": "월",
           "condition": "Rain",
           "high": 12,
-          "low": 8,
+          "low": 9,
           "pop": 76,
           "sunrise": "07:32",
           "sunset": "17:14"
@@ -453,7 +453,6 @@
   },
   "slots": {
     "delivery": [],
-    "jobs": [],
     "interests": []
   },
   "deliveries": {

@@ -26,7 +26,7 @@ python3 tools/update_data.py          # data.json + index.html 내장 데이터
 git commit -am "chore: 아침 날씨 갱신" && git push
 ```
 
-`data.json`의 `deliveries`(배송)와 `slots`(채용·관심사)는 `update_data.py`가 덮어쓰지 않고 기존 값을 이어받습니다.
+`data.json`의 `deliveries`(배송)와 `slots`(관심사)는 `update_data.py`가 덮어쓰지 않고 기존 값을 이어받습니다.
 배송 현황은 쿠팡 주문목록에서 확인한 값을 `deliveries`에 적어 주면 됩니다.
 
 ## 출처

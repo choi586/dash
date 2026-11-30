@@ -131,13 +131,12 @@ def is_night(iso_time: str) -> bool:
 
 
 def slots_from(data_prev: dict | None) -> dict:
-    """택배·채용·관심사 슬롯은 날씨 갱신과 따로 관리되므로 이전 값을 이어받는다."""
+    """배송·관심사 슬롯은 날씨 갱신과 따로 관리되므로 이전 값을 이어받는다."""
     if not data_prev:
-        return {"delivery": [], "jobs": [], "interests": []}
+        return {"delivery": [], "interests": []}
     slots = data_prev.get("slots") or {}
     return {
         "delivery": slots.get("delivery", []),
-        "jobs": slots.get("jobs", []),
         "interests": slots.get("interests", []),
     }
 
