@@ -112,6 +112,9 @@ def defs() -> str:
     <stop offset="0" stop-color="#ffe9a8" stop-opacity="0.85"/>
     <stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/>
   </radialGradient>
+  <linearGradient id="gShade" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#f6d68e"/><stop offset="0.45" stop-color="#ffefb8"/><stop offset="1" stop-color="#eec97f"/>
+  </linearGradient>
   <radialGradient id="gScreenGlow" cx="0.5" cy="0.5" r="0.5">
     <stop offset="0" stop-color="#9d8cf0" stop-opacity="0.55"/>
     <stop offset="1" stop-color="#9d8cf0" stop-opacity="0"/>
@@ -359,14 +362,24 @@ def plant() -> str:
 
 
 def lamp() -> str:
-    x0, x1, y0, y1 = 236.0, 262.0, 152.0, 178.0
+    x0, x1, y0, y1 = 8.0, 32.0, 244.0, 268.0
+    cx, cy = P((x0 + x1) / 2, (y0 + y1) / 2)
+    top_z, bot_z = 148.0, 112.0
+    top_r, bot_r = 13.0, 23.0
+    y_top, y_bot = cy - top_z, cy - bot_z
     out = ['<g class="hot" data-act="lamp">', "<title>스탠드 · 밤 모드</title>"]
-    out.append(f'<ellipse cx="{P(249, 202)[0]:.0f}" cy="{P(249, 202)[1]:.0f}" rx="46" ry="18" fill="url(#gLamp)" class="lamp-glow"/>')
-    out.append(box(x0, y0, x1 - x0, y1 - y0, 0, 6, "#e7d6bd", "#cdba9d", "#d8c5a8"))
-    out.append(box(246, 162, 6, 6, 6, 118, "#d8c5a8", "#c3ad8e", "#cdb896"))
-    out.append(box(234, 150, 30, 30, 112, 140, "#ffe6a2", "#f3cf7d", "#f8dc90"))
-    out.append(f'<g transform="{plane_y(180)}"><rect x="236" y="112" width="26" height="4" rx="2" fill="#f6d98c"/></g>')
-    out.append(f'<ellipse cx="{P(249, 165, 110)[0]:.0f}" cy="{P(249, 165, 110)[1]:.0f}" rx="40" ry="14" fill="url(#gLamp)" opacity="0.9"/>')
+    # 바닥 빛무리
+    out.append(f'<ellipse class="lamp-glow" cx="{cx:.0f}" cy="{cy + 24:.0f}" rx="58" ry="22" fill="url(#gLamp)"/>')
+    out.append(f'<ellipse cx="{cx:.0f}" cy="{cy + 2:.0f}" rx="26" ry="9" fill="#b99a72" opacity="0.2" filter="url(#fSoft)"/>')
+    # 받침 · 기둥
+    out.append(box(x0, y0, x1 - x0, y1 - y0, 0, 5, "#e7d6bd", "#cdba9d", "#d8c5a8"))
+    wx, wy = (x0 + x1) / 2, (y0 + y1) / 2
+    out.append(box(wx - 3, wy - 3, 6, 6, 5, bot_z - 2, "#d9c5a6", "#bda584", "#c8b190"))
+    # 갓: 위 좁고 아래 넓은 원뿔
+    out.append(f'<polygon points="{cx - top_r:.1f},{y_top:.1f} {cx + top_r:.1f},{y_top:.1f} {cx + bot_r:.1f},{y_bot:.1f} {cx - bot_r:.1f},{y_bot:.1f}" fill="url(#gShade)"/>')
+    out.append(f'<ellipse cx="{cx:.1f}" cy="{y_top:.1f}" rx="{top_r}" ry="{top_r * 0.42:.1f}" fill="#f8dda0"/>')
+    out.append(f'<ellipse cx="{cx:.1f}" cy="{y_bot:.1f}" rx="{bot_r}" ry="{bot_r * 0.5:.1f}" fill="#ffeeb8"/>')
+    out.append(f'<ellipse cx="{cx:.1f}" cy="{y_bot + 6:.1f}" rx="{bot_r * 1.5:.0f}" ry="14" fill="url(#gLamp)" opacity="0.85"/>')
     out.append("</g>")
     return "".join(out)
 
@@ -462,7 +475,6 @@ def build() -> str:
         + floor()
         + window()
         + memo_board()
-        + garland()
         + bookshelf()
         + desk()
         + chair()
