@@ -171,6 +171,7 @@ body.dark .bubble,body.dark .bubble::after{background:#2b2540}
 .chip{font-size:11.5px;color:var(--ink-2);background:var(--card);border:1px solid var(--line-2);border-radius:999px;padding:4px 9px;white-space:nowrap}
 .hours{min-width:0;display:flex;gap:4px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none;-ms-overflow-style:none;-webkit-overflow-scrolling:touch}
 .hours::-webkit-scrollbar{display:none}
+.hours{-webkit-mask-image:linear-gradient(90deg,#000 86%,rgba(0,0,0,0) 100%);mask-image:linear-gradient(90deg,#000 86%,rgba(0,0,0,0) 100%)}
 .hour{flex:0 0 auto;width:47px;text-align:center;border-radius:12px;padding:6px 2px}
 .hour.now{background:var(--purple-soft)}
 .hour .t{font-size:10.5px;color:var(--muted);font-weight:700}
@@ -643,7 +644,7 @@ function deliveryHtml() {
       <span class="badge done">완료</span>
     </div>`).join('');
   return `${inTransit.length ? now : '<div class="empty">지금 오고 있는 택배가 없어요.</div>'}
-    ${recent.length ? `<details class="recent"><summary>최근 배송완료 ${recent.length}건<span class="src"> </span></summary>${doneRows}</details>` : ''}
+    ${recent.length ? `<details class="recent"><summary>최근 배송완료 ${recent.length}건</summary>${doneRows}</details>` : ''}
     <div class="deliv-meta" style="margin-top:10px">
       <a class="src-link" href="https://mc.coupang.com/ssr/desktop/order/list" target="_blank" rel="noopener">쿠팡에서 전체 보기 →</a>
     </div>`;
