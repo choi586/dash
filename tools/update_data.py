@@ -152,6 +152,11 @@ def deliveries_from(data_prev: dict | None):
     }
 
 
+def dorm_meals_from(data_prev: dict | None):
+    """기숙사 식단은 주간 단위로 따로 갱신되므로 기존 값을 그대로 둔다."""
+    return (data_prev or {}).get("dorm_meals") or {}
+
+
 def build() -> dict:
     try:
         prev = json.loads(DATA_PATH.read_text(encoding="utf-8"))
@@ -173,6 +178,7 @@ def build() -> dict:
         "cities": cities,
         "slots": slots_from(prev),
         "deliveries": deliveries_from(prev),
+        "dorm_meals": dorm_meals_from(prev),
     }
 
 

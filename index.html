@@ -5,7 +5,7 @@
 <title>나리 대시보드 · 수수</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#fbf4ec">
-<meta name="description" content="김포·수원 영통동 날씨와 미세먼지, 오늘 챙길 것, 배송 현황을 한눈에 보는 나리 님의 대시보드">
+<meta name="description" content="김포·수원 영통동 날씨와 미세먼지, 오늘 챙길 것, 배송 현황, 경희대 2기숙사 식단을 한눈에 보는 나리 님의 대시보드">
 
 <!-- 아이폰 홈 화면 웹앱 -->
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -238,6 +238,38 @@ details.recent[open] summary::after{transform:rotate(180deg)}
 .src-link{font-size:11.5px;font-weight:800;color:var(--purple-ink);text-decoration:none;border-bottom:1px dashed currentColor}
 .empty{font-size:12.5px;color:var(--muted);padding:10px 2px}
 
+/* ── 식단 ── */
+.meal-hours{
+  font-size:12px;font-weight:700;color:var(--ink-2);
+  background:var(--card-soft);border:1px dashed var(--line);border-radius:12px;
+  padding:8px 12px;margin-bottom:11px;
+}
+.meal-tabs{display:flex;gap:5px;overflow-x:auto;padding:1px 0 8px;scrollbar-width:none;-ms-overflow-style:none}
+.meal-tabs::-webkit-scrollbar{display:none}
+.meal-tab{
+  flex:1 0 auto;min-width:52px;border:1px solid var(--line);background:var(--card-soft);color:var(--ink-2);
+  font-size:12.5px;font-weight:800;padding:7px 0;border-radius:12px;cursor:pointer;
+  display:inline-flex;align-items:center;justify-content:center;gap:4px;
+}
+.meal-tab.on{background:var(--purple);border-color:var(--purple);color:#fff;box-shadow:0 2px 8px rgba(127,82,207,.32)}
+.meal-tab .today-dot{font-style:normal;font-size:9px;font-weight:800;background:#ffd76e;color:#6b4a00;border-radius:999px;padding:1px 5px;line-height:1.35}
+.meal-tab.on .today-dot{background:#fff;color:var(--purple-ink)}
+.meal-panel{border:1px solid var(--line-2);border-radius:16px;background:var(--card-soft);padding:12px 13px}
+.meal-date{font-size:13px;font-weight:800;color:var(--ink);margin-bottom:2px}
+.meal-course{padding-top:9px;margin-top:9px;border-top:1px solid var(--line-2)}
+.meal-course:first-child{border-top:0;margin-top:0;padding-top:0}
+.meal-course-head{display:flex;align-items:baseline;gap:7px;margin-bottom:6px}
+.meal-course-name{font-size:12.5px;font-weight:800;color:var(--purple-ink)}
+.meal-time{font-size:10.5px;color:var(--muted);font-weight:700}
+.meal-corner{display:flex;gap:7px;align-items:flex-start;margin-top:6px}
+.meal-corner-label{
+  flex:none;font-size:10.5px;font-weight:800;color:var(--purple-ink);background:var(--purple-soft);
+  border-radius:999px;padding:3px 8px;margin-top:1px;white-space:nowrap;
+}
+.meal-items{display:flex;flex-wrap:wrap;gap:5px;min-width:0}
+.meal-item{font-size:12px;color:var(--ink-2);background:var(--card);border:1px solid var(--line-2);border-radius:10px;padding:4px 9px;line-height:1.35}
+.meal-foot{font-size:11px;color:var(--muted);margin-top:9px}
+
 /* ── 챙김 보드 ── */
 .todo-form{display:flex;gap:7px;margin-bottom:10px}
 .todo-form input{
@@ -394,6 +426,15 @@ footer .susu{color:var(--purple-ink);font-weight:800}
     <div id="deliveryBody"></div>
   </section>
 
+  <!-- 식단 -->
+  <section class="card" id="meals">
+    <div class="card-head">
+      <h2><span class="dot" style="background:var(--amber);box-shadow:0 0 0 4px #fdf1dc"></span>🍽️ 경희대 2기숙사 식단</h2>
+      <a class="src-link" id="mealSrc" href="https://dorm2.khu.ac.kr/50/5030.do" target="_blank" rel="noopener">식단표 원본 →</a>
+    </div>
+    <div id="mealBody"></div>
+  </section>
+
   <!-- 챙김 보드 -->
   <section class="card" id="board">
     <div class="card-head">
@@ -435,7 +476,7 @@ footer .susu{color:var(--purple-ink);font-weight:800}
 
 <script>
 /*BUNDLED_DATA_START*/
-const BUNDLED_DATA = {"generated_at":"2026-12-05T16:36:39+09:00","generated_label":"12/05 16:36","generated_long":"2026년 12월 5일 토요일 16:36","updated_by":"수수 (Pickle)","attribution":{"weather":"<a href=\"https://developer.apple.com/weatherkit/data-source-attribution/\">&#xF8FF; Weather</a>","air":"<a href=\"https://www.airkorea.or.kr/\">AirKorea · 한국환경공단</a>"},"cities":{"gimpo":{"key":"gimpo","name":"김포","place":"Gimpo-si, Gyeonggi-do, South Korea","now":{"time":"2026-12-05T16:34","temp":10,"feels":6,"condition":"Rain","humidity":90,"wind_kmh":14,"wind_direction":"E","uv":0,"night":false},"today":{"high":10,"low":5,"pop":100,"sunrise":"07:33","sunset":"17:14","condition":"Heavy Rain"},"hours":[{"time":"2026-12-05T16:00","temp":9,"condition":"Heavy Rain","pop":94},{"time":"2026-12-05T17:00","temp":10,"condition":"Rain","pop":91},{"time":"2026-12-05T18:00","temp":10,"condition":"Rain","pop":92},{"time":"2026-12-05T19:00","temp":10,"condition":"Rain","pop":86},{"time":"2026-12-05T20:00","temp":10,"condition":"Rain","pop":85},{"time":"2026-12-05T21:00","temp":10,"condition":"Drizzle","pop":70},{"time":"2026-12-05T22:00","temp":10,"condition":"Drizzle","pop":68},{"time":"2026-12-05T23:00","temp":10,"condition":"Drizzle","pop":63},{"time":"2026-12-06T00:00","temp":10,"condition":"Drizzle","pop":55},{"time":"2026-12-06T01:00","temp":9,"condition":"Drizzle","pop":44},{"time":"2026-12-06T02:00","temp":9,"condition":"Drizzle","pop":35},{"time":"2026-12-06T03:00","temp":9,"condition":"Cloudy","pop":0},{"time":"2026-12-06T04:00","temp":8,"condition":"Cloudy","pop":0},{"time":"2026-12-06T05:00","temp":8,"condition":"Cloudy","pop":0},{"time":"2026-12-06T06:00","temp":8,"condition":"Cloudy","pop":0},{"time":"2026-12-06T07:00","temp":8,"condition":"Cloudy","pop":0},{"time":"2026-12-06T08:00","temp":8,"condition":"Cloudy","pop":0},{"time":"2026-12-06T09:00","temp":9,"condition":"Cloudy","pop":0}],"days":[{"date":"2026-12-05","weekday":"토","condition":"Heavy Rain","high":10,"low":5,"pop":100,"sunrise":"07:33","sunset":"17:14"},{"date":"2026-12-06","weekday":"일","condition":"Drizzle","high":12,"low":8,"pop":91,"sunrise":"07:34","sunset":"17:14"},{"date":"2026-12-07","weekday":"월","condition":"Rain","high":11,"low":7,"pop":98,"sunrise":"07:35","sunset":"17:14"},{"date":"2026-12-08","weekday":"화","condition":"Rain","high":9,"low":5,"pop":95,"sunrise":"07:35","sunset":"17:14"},{"date":"2026-12-09","weekday":"수","condition":"Rain","high":7,"low":4,"pop":92,"sunrise":"07:36","sunset":"17:14"},{"date":"2026-12-10","weekday":"목","condition":"Drizzle","high":8,"low":4,"pop":87,"sunrise":"07:37","sunset":"17:15"},{"date":"2026-12-11","weekday":"금","condition":"Drizzle","high":9,"low":3,"pop":82,"sunrise":"07:38","sunset":"17:15"}],"air":{"available":true,"station":"한강신도시","observed_at":"2026-12-05T16:00:00+09:00","pm10":{"value":19.0,"grade_1h":"좋음","grade_24h":"보통"},"pm25":{"value":21.0,"grade_1h":"보통","grade_24h":"보통"}}},"suwon":{"key":"suwon","name":"수원 영통동","place":"Yeongtong-dong, Yeongtong-gu, Suwon-si, Gyeonggi-do, South Korea","now":{"time":"2026-12-05T16:36","temp":10,"feels":5,"condition":"Rain","humidity":89,"wind_kmh":17,"wind_direction":"E","uv":0,"night":false},"today":{"high":11,"low":4,"pop":100,"sunrise":"07:30","sunset":"17:13","condition":"Heavy Rain"},"hours":[{"time":"2026-12-05T16:00","temp":9,"condition":"Rain","pop":93},{"time":"2026-12-05T17:00","temp":10,"condition":"Rain","pop":92},{"time":"2026-12-05T18:00","temp":10,"condition":"Rain","pop":88},{"time":"2026-12-05T19:00","temp":11,"condition":"Rain","pop":88},{"time":"2026-12-05T20:00","temp":11,"condition":"Rain","pop":85},{"time":"2026-12-05T21:00","temp":11,"condition":"Rain","pop":78},{"time":"2026-12-05T22:00","temp":11,"condition":"Drizzle","pop":74},{"time":"2026-12-05T23:00","temp":11,"condition":"Drizzle","pop":66},{"time":"2026-12-06T00:00","temp":11,"condition":"Drizzle","pop":59},{"time":"2026-12-06T01:00","temp":11,"condition":"Drizzle","pop":53},{"time":"2026-12-06T02:00","temp":11,"condition":"Drizzle","pop":38},{"time":"2026-12-06T03:00","temp":10,"condition":"Cloudy","pop":26},{"time":"2026-12-06T04:00","temp":10,"condition":"Cloudy","pop":21},{"time":"2026-12-06T05:00","temp":10,"condition":"Cloudy","pop":8},{"time":"2026-12-06T06:00","temp":10,"condition":"Cloudy","pop":0},{"time":"2026-12-06T07:00","temp":10,"condition":"Cloudy","pop":8},{"time":"2026-12-06T08:00","temp":11,"condition":"Cloudy","pop":0},{"time":"2026-12-06T09:00","temp":11,"condition":"Cloudy","pop":0}],"days":[{"date":"2026-12-05","weekday":"토","condition":"Heavy Rain","high":11,"low":4,"pop":100,"sunrise":"07:30","sunset":"17:13"},{"date":"2026-12-06","weekday":"일","condition":"Drizzle","high":14,"low":10,"pop":95,"sunrise":"07:31","sunset":"17:13"},{"date":"2026-12-07","weekday":"월","condition":"Rain","high":12,"low":10,"pop":98,"sunrise":"07:31","sunset":"17:13"},{"date":"2026-12-08","weekday":"화","condition":"Rain","high":10,"low":8,"pop":95,"sunrise":"07:32","sunset":"17:13"},{"date":"2026-12-09","weekday":"수","condition":"Rain","high":8,"low":5,"pop":93,"sunrise":"07:33","sunset":"17:14"},{"date":"2026-12-10","weekday":"목","condition":"Drizzle","high":8,"low":4,"pop":86,"sunrise":"07:34","sunset":"17:14"},{"date":"2026-12-11","weekday":"금","condition":"Drizzle","high":9,"low":4,"pop":85,"sunrise":"07:35","sunset":"17:14"}],"air":{"available":true,"station":"영통동","observed_at":"2026-12-05T16:00:00+09:00","pm10":{"value":23.0,"grade_1h":"좋음","grade_24h":"보통"},"pm25":{"value":15.0,"grade_1h":"좋음","grade_24h":"보통"}}}},"slots":{"delivery":[],"interests":[]},"deliveries":{"source":"쿠팡","updated_at":"2026-12-05T16:36:49+09:00","updated_label":"12/05 16:36","url":"https://mc.coupang.com/ssr/desktop/order/list","in_transit":[],"recent":[{"title":"웅진 티즐 제로 피치우롱티, 500ml, 20개","status":"배송완료","ordered_at":"2026-12-03","delivered_at":"2026-12-04","qty":1,"price":15720},{"title":"로지텍 울트라 슬림 휴대용 팬터그래프키 키보드, 그래파이트, KEYS-TO-GO 2, 제조사축","status":"배송완료","ordered_at":"2026-12-03","delivered_at":"2026-12-04","qty":1,"price":85850},{"title":"바브키즈 주니어 아동용 초등생 포인트 기모 팬츠, 19호, 크림베이지","status":"배송완료","ordered_at":"2026-12-02","delivered_at":"2026-12-02","qty":1,"price":15900},{"title":"나인식스뉴욕 심플 벨티트 롱 스커트 NQ3WH001L0, 다크베이지, MEDIUM","status":"배송완료","ordered_at":"2026-12-01","delivered_at":"2026-12-02","qty":1,"price":20900},{"title":"카카오프렌즈 스낵 클리어 맥세이프 휴대폰 케이스, 아이폰 16 Pro, 춘식이 포테토칩","status":"배송완료","ordered_at":"2026-11-30","delivered_at":"2026-12-01","qty":1,"price":5060}]}};
+const BUNDLED_DATA = {"generated_at":"2026-12-16T17:10:52+09:00","generated_label":"12/16 17:10","generated_long":"2026년 12월 16일 수요일 17:10","updated_by":"수수 (Pickle)","attribution":{"weather":"<a href=\"https://developer.apple.com/weatherkit/data-source-attribution/\">&#xF8FF; Weather</a>","air":"<a href=\"https://www.airkorea.or.kr/\">AirKorea · 한국환경공단</a>"},"cities":{"gimpo":{"key":"gimpo","name":"김포","place":"Gimpo-si, Gyeonggi-do, South Korea","now":{"time":"2026-12-16T17:07","temp":6,"feels":4,"condition":"Drizzle","humidity":84,"wind_kmh":9,"wind_direction":"E","uv":0,"night":false},"today":{"high":6,"low":5,"pop":100,"sunrise":"07:41","sunset":"17:16","condition":"Rain"},"hours":[{"time":"2026-12-16T17:00","temp":6,"condition":"Drizzle","pop":82},{"time":"2026-12-16T18:00","temp":5,"condition":"Drizzle","pop":83},{"time":"2026-12-16T19:00","temp":5,"condition":"Drizzle","pop":84},{"time":"2026-12-16T20:00","temp":5,"condition":"Rain","pop":84},{"time":"2026-12-16T21:00","temp":5,"condition":"Rain","pop":82},{"time":"2026-12-16T22:00","temp":5,"condition":"Drizzle","pop":82},{"time":"2026-12-16T23:00","temp":5,"condition":"Rain","pop":82},{"time":"2026-12-17T00:00","temp":5,"condition":"Drizzle","pop":81},{"time":"2026-12-17T01:00","temp":4,"condition":"Drizzle","pop":78},{"time":"2026-12-17T02:00","temp":4,"condition":"Drizzle","pop":78},{"time":"2026-12-17T03:00","temp":4,"condition":"Drizzle","pop":77},{"time":"2026-12-17T04:00","temp":4,"condition":"Drizzle","pop":73},{"time":"2026-12-17T05:00","temp":4,"condition":"Drizzle","pop":67},{"time":"2026-12-17T06:00","temp":4,"condition":"Cloudy","pop":0},{"time":"2026-12-17T07:00","temp":4,"condition":"Cloudy","pop":0},{"time":"2026-12-17T08:00","temp":3,"condition":"Cloudy","pop":20},{"time":"2026-12-17T09:00","temp":4,"condition":"Mostly Cloudy","pop":9},{"time":"2026-12-17T10:00","temp":4,"condition":"Mostly Cloudy","pop":0}],"days":[{"date":"2026-12-16","weekday":"수","condition":"Rain","high":6,"low":5,"pop":100,"sunrise":"07:41","sunset":"17:16"},{"date":"2026-12-17","weekday":"목","condition":"Drizzle","high":6,"low":3,"pop":97,"sunrise":"07:42","sunset":"17:16"},{"date":"2026-12-18","weekday":"금","condition":"Mostly Cloudy","high":4,"low":-3,"pop":0,"sunrise":"07:43","sunset":"17:17"},{"date":"2026-12-19","weekday":"토","condition":"Mostly Cloudy","high":1,"low":-5,"pop":0,"sunrise":"07:43","sunset":"17:17"},{"date":"2026-12-20","weekday":"일","condition":"Drizzle","high":4,"low":-4,"pop":48,"sunrise":"07:44","sunset":"17:17"},{"date":"2026-12-21","weekday":"월","condition":"Mostly Clear","high":5,"low":-2,"pop":0,"sunrise":"07:44","sunset":"17:18"},{"date":"2026-12-22","weekday":"화","condition":"Mostly Clear","high":4,"low":-2,"pop":0,"sunrise":"07:45","sunset":"17:18"}],"air":{"available":true,"station":"한강신도시","observed_at":"2026-12-16T16:00:00+09:00","pm10":{"value":12.0,"grade_1h":"좋음","grade_24h":"좋음"},"pm25":{"value":9.0,"grade_1h":"좋음","grade_24h":"좋음"}}},"suwon":{"key":"suwon","name":"수원 영통동","place":"Yeongtong-dong, Yeongtong-gu, Suwon-si, Gyeonggi-do, South Korea","now":{"time":"2026-12-16T17:06","temp":5,"feels":5,"condition":"Rain","humidity":86,"wind_kmh":7,"wind_direction":"E","uv":0,"night":false},"today":{"high":6,"low":4,"pop":100,"sunrise":"07:38","sunset":"17:15","condition":"Rain"},"hours":[{"time":"2026-12-16T17:00","temp":5,"condition":"Rain","pop":83},{"time":"2026-12-16T18:00","temp":5,"condition":"Rain","pop":83},{"time":"2026-12-16T19:00","temp":5,"condition":"Rain","pop":83},{"time":"2026-12-16T20:00","temp":5,"condition":"Drizzle","pop":82},{"time":"2026-12-16T21:00","temp":5,"condition":"Rain","pop":81},{"time":"2026-12-16T22:00","temp":5,"condition":"Rain","pop":83},{"time":"2026-12-16T23:00","temp":5,"condition":"Rain","pop":82},{"time":"2026-12-17T00:00","temp":5,"condition":"Rain","pop":81},{"time":"2026-12-17T01:00","temp":5,"condition":"Rain","pop":77},{"time":"2026-12-17T02:00","temp":5,"condition":"Rain","pop":76},{"time":"2026-12-17T03:00","temp":4,"condition":"Drizzle","pop":77},{"time":"2026-12-17T04:00","temp":4,"condition":"Drizzle","pop":74},{"time":"2026-12-17T05:00","temp":4,"condition":"Drizzle","pop":69},{"time":"2026-12-17T06:00","temp":4,"condition":"Drizzle","pop":58},{"time":"2026-12-17T07:00","temp":4,"condition":"Drizzle","pop":46},{"time":"2026-12-17T08:00","temp":3,"condition":"Drizzle","pop":38},{"time":"2026-12-17T09:00","temp":3,"condition":"Cloudy","pop":20},{"time":"2026-12-17T10:00","temp":4,"condition":"Cloudy","pop":12}],"days":[{"date":"2026-12-16","weekday":"수","condition":"Rain","high":6,"low":4,"pop":100,"sunrise":"07:38","sunset":"17:15"},{"date":"2026-12-17","weekday":"목","condition":"Rain","high":6,"low":3,"pop":98,"sunrise":"07:39","sunset":"17:15"},{"date":"2026-12-18","weekday":"금","condition":"Mostly Cloudy","high":4,"low":-3,"pop":0,"sunrise":"07:40","sunset":"17:16"},{"date":"2026-12-19","weekday":"토","condition":"Cloudy","high":1,"low":-6,"pop":0,"sunrise":"07:40","sunset":"17:16"},{"date":"2026-12-20","weekday":"일","condition":"Snow","high":3,"low":-4,"pop":59,"sunrise":"07:41","sunset":"17:17"},{"date":"2026-12-21","weekday":"월","condition":"Flurries","high":5,"low":-2,"pop":58,"sunrise":"07:41","sunset":"17:17"},{"date":"2026-12-22","weekday":"화","condition":"Mostly Clear","high":5,"low":-4,"pop":0,"sunrise":"07:42","sunset":"17:17"}],"air":{"available":true,"station":"영통동","observed_at":"2026-12-16T16:00:00+09:00","pm10":{"value":null,"grade_1h":null,"grade_24h":null},"pm25":{"value":null,"grade_1h":null,"grade_24h":null}}}},"slots":{"delivery":[],"interests":[]},"deliveries":{"source":"쿠팡","updated_at":"2026-12-16T17:10:27+09:00","updated_label":"12/16 17:10","url":"https://mc.coupang.com/ssr/desktop/order/list","in_transit":[],"recent":[{"title":"존쿡델리미트 소고기 라구소스, 150g, 2개","status":"배송완료","ordered_at":"2026-12-14","delivered_at":"2026-12-15","qty":1,"price":5630},{"title":"덴마크 드링킹 요구르트 베리믹스, 275ml, 1개입, 8개","status":"배송완료","ordered_at":"2026-12-14","delivered_at":"2026-12-15","qty":1,"price":7980},{"title":"그릭데이 그릭요거트 시그니처, 100g, 3개","status":"배송완료","ordered_at":"2026-12-14","delivered_at":"2026-12-15","qty":1,"price":9400},{"title":"오뚜기 흰밥, 210g, 12개","status":"배송완료","ordered_at":"2026-12-14","delivered_at":"2026-12-15","qty":1,"price":11860},{"title":"고강도 분실방지 안전고리 스프링줄 2p, 블랙, 22 x 2.5 cm","status":"배송완료","ordered_at":"2026-12-11","delivered_at":"2026-12-11","qty":1,"price":1990},{"title":"제이지나 여성 내복 하의 보온 이너웨어 겨울 레깅스 바지, 블랙, XL","status":"배송완료","ordered_at":"2026-12-10","delivered_at":"2026-12-10","qty":1,"price":8900},{"title":"캐논 컬러 레이저복합기, MF664CDW","status":"배송완료","ordered_at":"2026-12-09","delivered_at":"2026-12-10","qty":1,"price":442220},{"title":"뷰앤디 본사 눈썹 잔털 지우개 전동 눈썹 정리기, 눈썹정리기","status":"배송완료","ordered_at":"2026-12-07","delivered_at":"2026-12-07","qty":1,"price":25300}]},"dorm_meals":{"source":"경희대학교 제2기숙사","url":"https://dorm2.khu.ac.kr/50/5030.do","updated_at":"2026-12-16T17:10:27+09:00","hours":{"weekday":{"lunch":"11:30–13:30","dinner":"17:00–18:30"},"weekend":"휴무"},"week_label":"2026-12-14 ~ 2026-12-20","days":[{"date":"2026-12-14","weekday":"월","lunch":{"corners":[{"label":"A코너","items":["철판베이컨김치볶음밥&달걀후라이","맑은유부장국","버갈튀(허니버터갈릭감자튀김)","콘샐러드","오이지무침","깍두기"]},{"label":"B코너","items":["교자만두떡국","쌀밥","두부양념찜","건파래볶음","오이지무침","배추김치"]}]},"dinner":{"label":"","items":["콩나물영양밥&양념간장","시금치된장국","씨앗닭강정","파프리카한식잡채","무말랭이무침","배추김치"]}},{"date":"2026-12-15","weekday":"화","lunch":{"corners":[{"label":"A코너","items":["홍합볶음짬뽕","추가쌀밥","달걀파국","도톰군만두&초간장","그린샐러드&드레싱","배추김치"]},{"label":"B코너","items":["돈육순살해장국","쌀밥","알감자조림","호박건새우볶음","다시마쌈&초장","깍두기"]}]},"dinner":{"label":"분식DAY","items":["국물떡볶이","김가루볶음밥","얼큰어묵국","순대찜&맛소금","단무지","배추김치","요구르트"]}},{"date":"2026-12-16","weekday":"수","lunch":{"corners":[{"label":"A코너","items":["치킨마요덮밥","맑은두부장국","통감자버터구이","궁채절임","깍두기","미니핫도그&케찹"]},{"label":"B코너","items":["쇠고기미역국","쌀밥","비엔나소시지조림","브로콜리두부무침","세발나물생채","배추김치"]}]},"dinner":{"label":"","items":["가쓰오김치우동","후리가케밥","수제야채튀김&초간장","마카로니샐러드","고추지무침","깍두기"]}},{"date":"2026-12-17","weekday":"목","lunch":{"corners":[{"label":"A코너","items":["철판)돈육숙주볶음","쌀밥","근대된장국","한입땡전&케찹","쌈무","배추김치"]},{"label":"B코너","items":["마파두부덮밥","콩나물맑은국","크로켓&스위트칠리소스","그린샐러드&드레싱","짜사이무침","배추김치"]}]},"dinner":{"label":"","items":["생선까스&와사비마요소스","쌀밥","건새우무국","감자채볶음","치커리생채","깍두기"]}},{"date":"2026-12-18","weekday":"금","lunch":{"corners":[{"label":"","items":["우삼겹육개장&당면사리","쌀밥","옛날소시지전&케찹","미역줄기볶음","검정콩자반","깍두기"]}]},"dinner":{"label":"","items":["청양함박스테이크","쌀밥","순두부맑은국","미니새송이볶음","콩나물무침","배추김치"]}},{"date":"2026-12-19","weekday":"토","closed":true,"lunch":null,"dinner":null},{"date":"2026-12-20","weekday":"일","closed":true,"lunch":null,"dinner":null}]}};
 /*BUNDLED_DATA_END*/
 
 const $ = (s, r) => (r || document).querySelector(s);
@@ -655,6 +696,76 @@ function renderDelivery() {
   $('#deliverySrc').textContent = d ? `쿠팡 · ${d.updated_label || ''}` : '쿠팡';
 }
 
+/* ── 식단 ── */
+let mealDay = null;
+function kstTodayInfo() {
+  const map = { Mon: '월', Tue: '화', Wed: '수', Thu: '목', Fri: '금', Sat: '토', Sun: '일' };
+  try {
+    const parts = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit', weekday: 'short' }).formatToParts(new Date());
+    const o = {};
+    parts.forEach(p => { o[p.type] = p.value; });
+    return { date: `${o.year}-${o.month}-${o.day}`, weekday: map[o.weekday] || '월' };
+  } catch (e) {
+    const d = new Date();
+    const keys = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+    return { date: `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`, weekday: map[keys[d.getDay()]] || '월' };
+  }
+}
+function mealSectionHtml(title, time, section, fallbackLabel) {
+  const corners = section.corners || [{ label: section.label || fallbackLabel || '', items: section.items || [] }];
+  return `<div class="meal-course">
+      <div class="meal-course-head"><span class="meal-course-name">${title}</span>${time ? `<span class="meal-time">${escapeHtml(time)}</span>` : ''}</div>
+      ${corners.map(c => `<div class="meal-corner">
+        ${c.label ? `<span class="meal-corner-label">${escapeHtml(c.label)}</span>` : ''}
+        <div class="meal-items">${(c.items || []).map(it => `<span class="meal-item">${escapeHtml(it)}</span>`).join('')}</div>
+      </div>`).join('')}
+    </div>`;
+}
+function renderMeals() {
+  const m = DATA.dorm_meals;
+  const body = $('#mealBody');
+  if (!body) return;
+  if (!m || !Array.isArray(m.days) || !m.days.length) {
+    body.innerHTML = `<div class="empty">식단 정보를 아직 받지 못했어요.</div>`;
+    return;
+  }
+  const hours = m.hours || {};
+  const wdHours = hours.weekday || {};
+  const hoursTxt = [
+    wdHours.lunch ? `중식 ${wdHours.lunch}` : '',
+    wdHours.dinner ? `석식 ${wdHours.dinner}` : '',
+    hours.weekend ? `주말 ${hours.weekend}` : ''
+  ].filter(Boolean).join(' · ');
+  const today = kstTodayInfo();
+  const openDays = m.days.filter(d => !d.closed && (d.lunch || d.dinner));
+  if (!openDays.length) {
+    body.innerHTML = `<div class="empty">이번 주 식단 정보가 아직 없어요.</div>`;
+    return;
+  }
+  const hasDay = w => openDays.some(d => d.weekday === w);
+  if (!hasDay(mealDay)) mealDay = hasDay(today.weekday) ? today.weekday : openDays[0].weekday;
+  const day = openDays.find(d => d.weekday === mealDay) || openDays[0];
+  const dateTxt = day.date ? `${+day.date.slice(5, 7)}월 ${+day.date.slice(8, 10)}일 ${day.weekday}요일` : `${day.weekday}요일`;
+  const courses = [];
+  if (day.lunch) courses.push(mealSectionHtml('중식', wdHours.lunch, day.lunch, ''));
+  if (day.dinner) courses.push(mealSectionHtml('석식', wdHours.dinner, day.dinner, ''));
+  body.innerHTML = `${hoursTxt ? `<div class="meal-hours">${escapeHtml(hoursTxt)}</div>` : ''}
+    <div class="meal-tabs" role="tablist" aria-label="요일 선택">
+      ${openDays.map(d => `<button class="meal-tab${d.weekday === day.weekday ? ' on' : ''}" data-day="${d.weekday}" role="tab" aria-selected="${d.weekday === day.weekday}">${d.weekday}${d.date === today.date ? '<i class="today-dot">오늘</i>' : ''}</button>`).join('')}
+    </div>
+    <div class="meal-panel">
+      <div class="meal-date">${escapeHtml(dateTxt)}</div>
+      ${courses.join('') || '<div class="empty">이 날은 운영하지 않아요.</div>'}
+    </div>
+    <div class="meal-foot">${escapeHtml(m.week_label || '')}${m.source ? ' · ' + escapeHtml(m.source) : ''} · 사정에 따라 바뀔 수 있어요</div>`;
+}
+$('#mealBody').addEventListener('click', e => {
+  const b = e.target.closest('button[data-day]');
+  if (!b) return;
+  mealDay = b.dataset.day;
+  renderMeals();
+});
+
 /* ── 슬롯(관심사) ── */
 function renderSlots() {
   const s = DATA.slots || {};
@@ -827,6 +938,7 @@ setInterval(tickClock, 15000);
 function renderAll() {
   renderWeather();
   renderDelivery();
+  renderMeals();
   renderSlots();
   renderTodos();
   $('#updatedAt').textContent = DATA.generated_label || '—';
