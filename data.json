@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T08:32:54+09:00",
-  "generated_label": "01/01 08:32",
-  "generated_long": "2027년 1월 1일 금요일 08:32",
+  "generated_at": "2027-01-02T08:32:30+09:00",
+  "generated_label": "01/02 08:32",
+  "generated_long": "2027년 1월 2일 토요일 08:32",
   "updated_by": "수수 (Pickle)",
   "attribution": {
     "weather": "<a href=\"https://developer.apple.com/weatherkit/data-source-attribution/\">&#xF8FF; Weather</a>",
@@ -13,172 +13,162 @@
       "name": "김포",
       "place": "Gimpo-si, Gyeonggi-do, South Korea",
       "now": {
-        "time": "2027-01-01T08:30",
-        "temp": -12,
-        "feels": -21,
-        "condition": "Mostly Cloudy",
-        "humidity": 58,
-        "wind_kmh": 24,
+        "time": "2027-01-02T08:30",
+        "temp": -9,
+        "feels": -9,
+        "condition": "Cloudy",
+        "humidity": 64,
+        "wind_kmh": 6,
         "wind_direction": "NW",
         "uv": 0,
         "night": false
       },
       "today": {
-        "high": -5,
-        "low": -12,
+        "high": -4,
+        "low": -10,
         "pop": 0,
         "sunrise": "07:48",
-        "sunset": "17:25",
-        "condition": "Mostly Clear"
+        "sunset": "17:26",
+        "condition": "Partly Cloudy"
       },
       "hours": [
         {
-          "time": "2027-01-01T08:00",
-          "temp": -12,
-          "condition": "Clear",
-          "pop": 0
-        },
-        {
-          "time": "2027-01-01T09:00",
-          "temp": -11,
-          "condition": "Clear",
-          "pop": 0
-        },
-        {
-          "time": "2027-01-01T10:00",
+          "time": "2027-01-02T08:00",
           "temp": -10,
-          "condition": "Clear",
+          "condition": "Partly Cloudy",
           "pop": 0
         },
         {
-          "time": "2027-01-01T11:00",
-          "temp": -9,
-          "condition": "Clear",
-          "pop": 0
-        },
-        {
-          "time": "2027-01-01T12:00",
+          "time": "2027-01-02T09:00",
           "temp": -8,
-          "condition": "Clear",
+          "condition": "Partly Cloudy",
           "pop": 0
         },
         {
-          "time": "2027-01-01T13:00",
+          "time": "2027-01-02T10:00",
           "temp": -7,
-          "condition": "Clear",
+          "condition": "Partly Cloudy",
           "pop": 0
         },
         {
-          "time": "2027-01-01T14:00",
+          "time": "2027-01-02T11:00",
           "temp": -6,
-          "condition": "Clear",
+          "condition": "Partly Cloudy",
           "pop": 0
         },
         {
-          "time": "2027-01-01T15:00",
-          "temp": -6,
-          "condition": "Mostly Clear",
-          "pop": 0
-        },
-        {
-          "time": "2027-01-01T16:00",
+          "time": "2027-01-02T12:00",
           "temp": -5,
           "condition": "Partly Cloudy",
           "pop": 0
         },
         {
-          "time": "2027-01-01T17:00",
-          "temp": -6,
+          "time": "2027-01-02T13:00",
+          "temp": -4,
+          "condition": "Mostly Cloudy",
+          "pop": 0
+        },
+        {
+          "time": "2027-01-02T14:00",
+          "temp": -4,
+          "condition": "Mostly Cloudy",
+          "pop": 0
+        },
+        {
+          "time": "2027-01-02T15:00",
+          "temp": -4,
           "condition": "Partly Cloudy",
           "pop": 0
         },
         {
-          "time": "2027-01-01T18:00",
-          "temp": -6,
-          "condition": "Partly Cloudy",
-          "pop": 0
-        },
-        {
-          "time": "2027-01-01T19:00",
-          "temp": -7,
+          "time": "2027-01-02T16:00",
+          "temp": -4,
           "condition": "Mostly Clear",
           "pop": 0
         },
         {
-          "time": "2027-01-01T20:00",
-          "temp": -8,
-          "condition": "Partly Cloudy",
+          "time": "2027-01-02T17:00",
+          "temp": -5,
+          "condition": "Mostly Clear",
           "pop": 0
         },
         {
-          "time": "2027-01-01T21:00",
-          "temp": -8,
-          "condition": "Mostly Cloudy",
-          "pop": 0
-        },
-        {
-          "time": "2027-01-01T22:00",
-          "temp": -7,
-          "condition": "Mostly Cloudy",
-          "pop": 0
-        },
-        {
-          "time": "2027-01-01T23:00",
-          "temp": -7,
-          "condition": "Mostly Cloudy",
-          "pop": 0
-        },
-        {
-          "time": "2027-01-02T00:00",
-          "temp": -7,
-          "condition": "Flurries",
-          "pop": 11
-        },
-        {
-          "time": "2027-01-02T01:00",
+          "time": "2027-01-02T18:00",
           "temp": -6,
-          "condition": "Mostly Cloudy",
+          "condition": "Clear",
+          "pop": 0
+        },
+        {
+          "time": "2027-01-02T19:00",
+          "temp": -7,
+          "condition": "Clear",
+          "pop": 0
+        },
+        {
+          "time": "2027-01-02T20:00",
+          "temp": -8,
+          "condition": "Clear",
+          "pop": 0
+        },
+        {
+          "time": "2027-01-02T21:00",
+          "temp": -8,
+          "condition": "Clear",
+          "pop": 0
+        },
+        {
+          "time": "2027-01-02T22:00",
+          "temp": -8,
+          "condition": "Clear",
+          "pop": 0
+        },
+        {
+          "time": "2027-01-02T23:00",
+          "temp": -9,
+          "condition": "Clear",
+          "pop": 0
+        },
+        {
+          "time": "2027-01-03T00:00",
+          "temp": -9,
+          "condition": "Clear",
+          "pop": 0
+        },
+        {
+          "time": "2027-01-03T01:00",
+          "temp": -9,
+          "condition": "Clear",
           "pop": 0
         }
       ],
       "days": [
         {
-          "date": "2027-01-01",
-          "weekday": "금",
-          "condition": "Mostly Clear",
-          "high": -5,
-          "low": -12,
-          "pop": 0,
-          "sunrise": "07:48",
-          "sunset": "17:25"
-        },
-        {
           "date": "2027-01-02",
           "weekday": "토",
-          "condition": "Flurries",
+          "condition": "Partly Cloudy",
           "high": -4,
-          "low": -9,
-          "pop": 35,
+          "low": -10,
+          "pop": 0,
           "sunrise": "07:48",
           "sunset": "17:26"
         },
         {
           "date": "2027-01-03",
           "weekday": "일",
-          "condition": "Flurries",
-          "high": -1,
+          "condition": "Snow",
+          "high": -2,
           "low": -10,
-          "pop": 38,
+          "pop": 44,
           "sunrise": "07:49",
           "sunset": "17:27"
         },
         {
           "date": "2027-01-04",
           "weekday": "월",
-          "condition": "Flurries",
-          "high": -1,
+          "condition": "Snow",
+          "high": 0,
           "low": -7,
-          "pop": 47,
+          "pop": 60,
           "sunrise": "07:49",
           "sunset": "17:27"
         },
@@ -195,10 +185,10 @@
         {
           "date": "2027-01-06",
           "weekday": "수",
-          "condition": "Flurries",
+          "condition": "Snow",
           "high": -1,
           "low": -8,
-          "pop": 40,
+          "pop": 52,
           "sunrise": "07:49",
           "sunset": "17:29"
         },
@@ -206,24 +196,34 @@
           "date": "2027-01-07",
           "weekday": "목",
           "condition": "Clear",
-          "high": -3,
+          "high": -4,
           "low": -10,
           "pop": 0,
           "sunrise": "07:49",
           "sunset": "17:30"
+        },
+        {
+          "date": "2027-01-08",
+          "weekday": "금",
+          "condition": "Mostly Cloudy",
+          "high": 1,
+          "low": -9,
+          "pop": 0,
+          "sunrise": "07:49",
+          "sunset": "17:31"
         }
       ],
       "air": {
         "available": true,
         "station": "한강신도시",
-        "observed_at": "2027-01-01T08:00:00+09:00",
+        "observed_at": "2027-01-02T08:00:00+09:00",
         "pm10": {
-          "value": 73.0,
-          "grade_1h": "보통",
-          "grade_24h": "보통"
+          "value": 12.0,
+          "grade_1h": "좋음",
+          "grade_24h": "좋음"
         },
         "pm25": {
-          "value": 7.0,
+          "value": 10.0,
           "grade_1h": "좋음",
           "grade_24h": "좋음"
         }
@@ -234,152 +234,142 @@
       "name": "수원 영통동",
       "place": "Yeongtong-dong, Yeongtong-gu, Suwon-si, Gyeonggi-do, South Korea",
       "now": {
-        "time": "2027-01-01T08:32",
-        "temp": -12,
-        "feels": -19,
-        "condition": "Mostly Clear",
-        "humidity": 54,
-        "wind_kmh": 20,
+        "time": "2027-01-02T08:31",
+        "temp": -9,
+        "feels": -9,
+        "condition": "Cloudy",
+        "humidity": 66,
+        "wind_kmh": 5,
         "wind_direction": "NW",
         "uv": 0,
         "night": false
       },
       "today": {
-        "high": -5,
-        "low": -12,
-        "pop": 31,
+        "high": -3,
+        "low": -10,
+        "pop": 0,
         "sunrise": "07:45",
-        "sunset": "17:24",
-        "condition": "Flurries"
+        "sunset": "17:25",
+        "condition": "Partly Cloudy"
       },
       "hours": [
         {
-          "time": "2027-01-01T08:00",
-          "temp": -12,
-          "condition": "Clear",
-          "pop": 0
-        },
-        {
-          "time": "2027-01-01T09:00",
-          "temp": -12,
-          "condition": "Clear",
-          "pop": 0
-        },
-        {
-          "time": "2027-01-01T10:00",
+          "time": "2027-01-02T08:00",
           "temp": -10,
-          "condition": "Clear",
+          "condition": "Partly Cloudy",
           "pop": 0
         },
         {
-          "time": "2027-01-01T11:00",
+          "time": "2027-01-02T09:00",
           "temp": -9,
-          "condition": "Clear",
+          "condition": "Mostly Cloudy",
           "pop": 0
         },
         {
-          "time": "2027-01-01T12:00",
-          "temp": -8,
-          "condition": "Clear",
+          "time": "2027-01-02T10:00",
+          "temp": -7,
+          "condition": "Mostly Cloudy",
           "pop": 0
         },
         {
-          "time": "2027-01-01T13:00",
+          "time": "2027-01-02T11:00",
           "temp": -6,
-          "condition": "Clear",
+          "condition": "Mostly Cloudy",
           "pop": 0
         },
         {
-          "time": "2027-01-01T14:00",
-          "temp": -6,
-          "condition": "Clear",
+          "time": "2027-01-02T12:00",
+          "temp": -5,
+          "condition": "Partly Cloudy",
           "pop": 0
         },
         {
-          "time": "2027-01-01T15:00",
+          "time": "2027-01-02T13:00",
+          "temp": -4,
+          "condition": "Mostly Cloudy",
+          "pop": 0
+        },
+        {
+          "time": "2027-01-02T14:00",
+          "temp": -4,
+          "condition": "Mostly Cloudy",
+          "pop": 0
+        },
+        {
+          "time": "2027-01-02T15:00",
+          "temp": -3,
+          "condition": "Mostly Cloudy",
+          "pop": 0
+        },
+        {
+          "time": "2027-01-02T16:00",
+          "temp": -4,
+          "condition": "Mostly Cloudy",
+          "pop": 0
+        },
+        {
+          "time": "2027-01-02T17:00",
           "temp": -5,
           "condition": "Mostly Clear",
           "pop": 0
         },
         {
-          "time": "2027-01-01T16:00",
+          "time": "2027-01-02T18:00",
           "temp": -6,
           "condition": "Mostly Clear",
           "pop": 0
         },
         {
-          "time": "2027-01-01T17:00",
-          "temp": -6,
-          "condition": "Partly Cloudy",
+          "time": "2027-01-02T19:00",
+          "temp": -7,
+          "condition": "Clear",
           "pop": 0
         },
         {
-          "time": "2027-01-01T18:00",
-          "temp": -6,
-          "condition": "Mostly Cloudy",
+          "time": "2027-01-02T20:00",
+          "temp": -7,
+          "condition": "Clear",
           "pop": 0
         },
         {
-          "time": "2027-01-01T19:00",
-          "temp": -7,
-          "condition": "Mostly Cloudy",
+          "time": "2027-01-02T21:00",
+          "temp": -8,
+          "condition": "Clear",
           "pop": 0
         },
         {
-          "time": "2027-01-01T20:00",
-          "temp": -7,
-          "condition": "Partly Cloudy",
+          "time": "2027-01-02T22:00",
+          "temp": -9,
+          "condition": "Clear",
           "pop": 0
         },
         {
-          "time": "2027-01-01T21:00",
-          "temp": -7,
-          "condition": "Partly Cloudy",
+          "time": "2027-01-02T23:00",
+          "temp": -9,
+          "condition": "Clear",
           "pop": 0
         },
         {
-          "time": "2027-01-01T22:00",
-          "temp": -7,
-          "condition": "Mostly Cloudy",
-          "pop": 5
-        },
-        {
-          "time": "2027-01-01T23:00",
-          "temp": -7,
-          "condition": "Mostly Cloudy",
+          "time": "2027-01-03T00:00",
+          "temp": -9,
+          "condition": "Clear",
           "pop": 0
         },
         {
-          "time": "2027-01-02T00:00",
-          "temp": -7,
-          "condition": "Cloudy",
-          "pop": 9
-        },
-        {
-          "time": "2027-01-02T01:00",
-          "temp": -7,
-          "condition": "Snow",
-          "pop": 11
+          "time": "2027-01-03T01:00",
+          "temp": -9,
+          "condition": "Clear",
+          "pop": 0
         }
       ],
       "days": [
         {
-          "date": "2027-01-01",
-          "weekday": "금",
-          "condition": "Flurries",
-          "high": -5,
-          "low": -12,
-          "pop": 31,
-          "sunrise": "07:45",
-          "sunset": "17:24"
-        },
-        {
           "date": "2027-01-02",
           "weekday": "토",
-          "condition": "Snow",
-          "high": -4,
+          "condition": "Partly Cloudy",
+          "high": -3,
           "low": -10,
-          "pop": 41,
+          "pop": 0,
           "sunrise": "07:45",
           "sunset": "17:25"
         },
@@ -389,7 +379,7 @@
           "condition": "Flurries",
           "high": -1,
           "low": -11,
-          "pop": 36,
+          "pop": 37,
           "sunrise": "07:45",
           "sunset": "17:26"
         },
@@ -398,8 +388,8 @@
           "weekday": "월",
           "condition": "Flurries",
           "high": 0,
-          "low": -7,
-          "pop": 40,
+          "low": -6,
+          "pop": 56,
           "sunrise": "07:46",
           "sunset": "17:26"
         },
@@ -409,17 +399,17 @@
           "condition": "Clear",
           "high": -2,
           "low": -8,
-          "pop": 33,
+          "pop": 0,
           "sunrise": "07:46",
           "sunset": "17:27"
         },
         {
           "date": "2027-01-06",
           "weekday": "수",
-          "condition": "Flurries",
-          "high": -1,
+          "condition": "Snow",
+          "high": 0,
           "low": -8,
-          "pop": 38,
+          "pop": 58,
           "sunrise": "07:46",
           "sunset": "17:28"
         },
@@ -427,24 +417,34 @@
           "date": "2027-01-07",
           "weekday": "목",
           "condition": "Clear",
-          "high": -3,
-          "low": -10,
+          "high": -4,
+          "low": -11,
           "pop": 0,
           "sunrise": "07:46",
           "sunset": "17:29"
+        },
+        {
+          "date": "2027-01-08",
+          "weekday": "금",
+          "condition": "Mostly Cloudy",
+          "high": 0,
+          "low": -10,
+          "pop": 0,
+          "sunrise": "07:46",
+          "sunset": "17:30"
         }
       ],
       "air": {
         "available": true,
         "station": "영통동",
-        "observed_at": "2027-01-01T08:00:00+09:00",
+        "observed_at": "2027-01-02T08:00:00+09:00",
         "pm10": {
-          "value": 51.0,
-          "grade_1h": "보통",
-          "grade_24h": "보통"
+          "value": 12.0,
+          "grade_1h": "좋음",
+          "grade_24h": "좋음"
         },
         "pm25": {
-          "value": 9.0,
+          "value": 12.0,
           "grade_1h": "좋음",
           "grade_24h": "좋음"
         }
@@ -457,15 +457,15 @@
   },
   "deliveries": {
     "source": "쿠팡",
-    "updated_at": "2027-01-01T08:33:11+09:00",
-    "updated_label": "01/01 08:33",
+    "updated_at": "2027-01-02T08:33:00+09:00",
+    "updated_label": "01/02 08:33",
     "url": "https://mc.coupang.com/ssr/desktop/order/list",
     "in_transit": [
       {
         "title": "콜게이트 그레이트 레귤러 플레이버 치약, 200g, 3개",
         "status": "상태 미확인",
         "carrier": "로켓배송",
-        "eta": "12/29 상품준비중(오후 8시 전 도착 예정) · 12/30·12/31·1/1 쿠팡 주문목록 접속 차단으로 상태 미확인",
+        "eta": "12/29 상품준비중(오후 8시 전 도착 예정) · 12/30·12/31·1/1·1/2 쿠팡 주문목록 접속 차단으로 상태 미확인",
         "ordered_at": "2026-12-29",
         "qty": 1,
         "price": 15180
